@@ -103,15 +103,6 @@ a:focus-visible {
   min-width: 0;
 }
 
-.eyebrow {
-  margin: 0 0 12px;
-  color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 h1,
 h2,
 h3,
@@ -188,8 +179,7 @@ h3 {
 }
 
 .news-list,
-.research-list,
-.project-list {
+.research-list {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -228,18 +218,12 @@ h3 {
   content: '';
 }
 
-.timeline-item {
-  padding: 5px 0 0;
-}
-
-.timeline-heading,
 .education-item {
   display: flex;
   justify-content: space-between;
   gap: 24px;
 }
 
-.timeline-heading p,
 .education-item p {
   margin-bottom: 0;
   color: var(--muted);
@@ -259,30 +243,6 @@ h3 {
 
 .timeline-meta span {
   color: var(--muted);
-}
-
-.subheading {
-  margin: 17px 0 7px;
-  color: var(--muted);
-  font-style: italic;
-}
-
-.project-list {
-  display: grid;
-  gap: 8px;
-}
-
-.project-list li {
-  position: relative;
-  padding-left: 19px;
-}
-
-.project-list li::before {
-  position: absolute;
-  left: 1px;
-  content: '•';
-  color: var(--accent);
-  font-weight: 700;
 }
 
 .education-list {
@@ -400,7 +360,6 @@ footer {
     max-height: 180px;
   }
 
-  .timeline-heading,
   .education-item {
     display: grid;
     gap: 4px;
